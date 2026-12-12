@@ -8,6 +8,8 @@ d = '/'
 si = 'si'
 no = 'no'
 
+print('\nEsta es una calculadora básica.')
+
 while ciclo:
     
     n1 = float(input('\nPor favor ingrese un número: '))
