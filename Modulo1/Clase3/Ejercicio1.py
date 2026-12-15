@@ -35,6 +35,7 @@ while ciclo:
                 
                     
         print(f'\n¡Lo ha logrado! {numero} es igual a {numero_aleatorio}')
+        ciclo = False
         input('\nPresione enter para finalizar.')
         break
     
