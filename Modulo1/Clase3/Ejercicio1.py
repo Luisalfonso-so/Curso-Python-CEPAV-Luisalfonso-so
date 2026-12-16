@@ -4,8 +4,6 @@ numero_aleatorio = r.randint(1,100)
 
 ciclo = True
 
-print('\nEl número generado es:',numero_aleatorio) #eliminar esta linea al completar.
-
 print('\nEl siguiente programa genera un número aleatorio, usted debe adivinarlo.')
 
 print('\n¡Comencemos!')
