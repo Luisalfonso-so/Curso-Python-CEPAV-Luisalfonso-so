@@ -31,7 +31,8 @@ while ciclo:
                 ciclo=True
             else:
                 ciclo=False
-                input('\nPresione enter para finalizar.')
+                break
+        
         elif op==r:   
             print('\nEl resultado es:',resta)
             
@@ -40,8 +41,8 @@ while ciclo:
                 ciclo=True
             else:
                 ciclo=False
-                input('\nPresione enter para finalizar.')
-            
+                break
+                
         elif op==m:
             print('\nEl resultado es:',multiplicacion)
             
@@ -50,12 +51,19 @@ while ciclo:
                 ciclo=True
             else:
                 ciclo=False
-                input('\nPresione enter para finalizar.')
+                break
             
         elif op==d:
             if n2==0:
+                
                 print('\nNo se puede dividir entre cero.')
-                n2 = float(input('Por favor ingrese un número: '))
+                n2 = float(input('Por favor ingrese un número distinto de cero: '))
+                
+                while n2==0:
+                    
+                    print('\nNo se puede dividir entre cero.')
+                    n2 = float(input('Por favor ingrese un número distinto de cero: '))
+                    
                 division = n1/n2
                 print('\nEl resultado es:',division)
                 
@@ -64,7 +72,8 @@ while ciclo:
                     ciclo=True
                 else:
                     ciclo=False
-                    input('\nPresione enter para finalizar.')
+                    break
+                    
             else:
                 division = n1/n2
                 print('\nEl resultado es:',division)
@@ -79,3 +88,5 @@ while ciclo:
     except Exception as error:
         
         print(f'\nError en el tipo de dato: {error}')
+        
+input('\nPresione enter para finalizar.')
