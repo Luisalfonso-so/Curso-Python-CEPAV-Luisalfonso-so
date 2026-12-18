@@ -11,7 +11,7 @@ while ciclo:
     
     try:
         
-        contraseña = str(input('Por favor ingrese su contraseña: '))
+        contraseña = str(input('Ingrese su contraseña por favor: '))
         
         for i in contraseña:
             elementos.append(i)
