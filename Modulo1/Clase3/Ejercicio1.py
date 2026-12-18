@@ -4,6 +4,11 @@ numero_aleatorio = r.randint(1,100)
 
 ciclo = True
 
+si = 'si'
+no = 'no'
+
+#print(numero_aleatorio)
+
 print('\nEl siguiente programa genera un número aleatorio, usted debe adivinarlo.')
 
 print('\n¡Comencemos!')
@@ -33,10 +38,22 @@ while ciclo:
                 
                     
         print(f'\n¡Lo ha logrado! {numero} es igual a {numero_aleatorio}')
-        ciclo = False
-        input('\nPresione enter para finalizar.')
-        break
+        
+        salida = str(input('\n¿Desea comenzar otro juego? (si/no): ')).strip().lower()
+        
+        while salida != si and salida != no:
+            print('\nOpción inválida.')
+            salida = str(input('\n¿Desea comenzar otro juego? (si/no): ')).strip().lower()
+            
+        if salida == si:
+            ciclo = True
+            
+        elif salida == no:
+            ciclo = False
+            break
     
     except Exception as error:
         
         print(f'\nEl tipo de dato ingresado no es correcto. {error}')
+        
+input('\nPresione enter para salir.')
