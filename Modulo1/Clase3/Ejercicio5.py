@@ -5,6 +5,8 @@ no = 'no'
 
 elementos = []
 
+#validador de contraseña
+
 while ciclo:
     
     try:
