@@ -49,13 +49,17 @@ while ciclo:
         cont_pc = 0
         cont_user = 0
         
-        preg = str(input('\n¿Desea comenzar otro juego? (si/no): ')).lower()
+        preg = str(input('\n¿Desea comenzar otro juego? (si/no): ')).strip().lower()
+        
+        while preg != si and preg != no:
+            print('\nOpción inválida.')
+            preg = str(input('\n¿Desea comenzar otro juego? (si/no): ')).strip().lower()
+            
         if preg == si:
             ciclo = True
+            
         elif preg == no:
             ciclo = False
-            break
-        else:
             break
                 
     except Exception as error:
