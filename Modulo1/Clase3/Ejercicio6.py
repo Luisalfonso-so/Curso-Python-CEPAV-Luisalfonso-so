@@ -32,17 +32,17 @@ while ciclo:
         
         preg = str(input('\n¿Desea ingresar otra frase (si/no): ')).strip().lower()
         
+        while preg != si and preg != no:
+            print('\nOpción inválida.')
+            preg = str(input('\n¿Desea ingresar otra frase (si/no): ')).strip().lower()
+            
         if preg == si:
+            ciclo = True
             almacenar.clear()
             cont_vocales = 0
-            ciclo = True
-        
+            
         elif preg == no:
             ciclo = False
-            break
-        
-        else:
-            print('\nOpción inválida.')
             break
         
     except Exception as error:
