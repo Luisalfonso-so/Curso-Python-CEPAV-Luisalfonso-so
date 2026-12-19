@@ -30,7 +30,7 @@ while ciclo:
         
         preg = str(input('\n¿Desea ingresar otra frase (si/no): ')).strip().lower()
         
-        while preg != si and preg != no:
+        while preg != si and preg != no: #para manejar si el usuario ingresa una opción inválida.
             
             print('\nOpción inválida.')
             preg = str(input('\n¿Desea ingresar otra frase (si/no): ')).strip().lower()
