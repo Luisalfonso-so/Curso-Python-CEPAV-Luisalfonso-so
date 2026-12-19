@@ -18,7 +18,7 @@ while ciclo:
         print('\n¿Qué operación desea realizar? (+,-,*,/):')
         op = input('\n')
         
-        while op != s and op != r and op != m and op != d:
+        while op != s and op != r and op != m and op != d: #para manejar un símbolo incorrecto.
             
             print('\nPor favor ingrese una operación válida.')
             op = input('\n')
