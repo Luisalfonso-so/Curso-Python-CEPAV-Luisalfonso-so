@@ -28,11 +28,10 @@ while ciclo:
                 
         print(f'\nEn la frase: "{frase}"\nHay un total de: {cont_vocales} vocales.')
         
-
-        
         preg = str(input('\n¿Desea ingresar otra frase (si/no): ')).strip().lower()
         
         while preg != si and preg != no:
+            
             print('\nOpción inválida.')
             preg = str(input('\n¿Desea ingresar otra frase (si/no): ')).strip().lower()
             
